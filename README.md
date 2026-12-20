@@ -11,6 +11,25 @@ DukaanIQ is a React + Vite frontend connected to a Java 17 / Spring Boot 3 backe
 - Analytics: monthly revenue and top-selling products.
 - Settings: store configuration persisted in MySQL.
 
+
+## Application Screenshots
+
+### Dashboard
+<img width="1917" height="911" alt="Dashboard" src="https://github.com/user-attachments/assets/568f900c-9afb-481c-9838-35acca21ce96" />
+
+
+### Products
+<img width="1917" height="902" alt="Products" src="https://github.com/user-attachments/assets/3c303d67-ec4b-45cc-a6a6-b70083ba8254" />
+
+
+### Sales
+<img width="1917" height="907" alt="Sales" src="https://github.com/user-attachments/assets/93ef8d59-baac-44b6-89cd-90b004d917d2" />
+
+
+### Analytics
+<img width="1917" height="907" alt="Analytics" src="https://github.com/user-attachments/assets/f6c69749-09e2-4807-bdd2-f7e7c56941d1" />
+
+
 ## Requirements
 - Java 17 or newer
 - Maven 3.6+
